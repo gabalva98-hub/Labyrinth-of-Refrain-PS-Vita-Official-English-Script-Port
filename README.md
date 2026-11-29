@@ -1,5 +1,7 @@
 # Labyrinth of Refrain: Coven of Dusk — PS Vita English Script Port
 
+**IMPORTANT: Use only the base game.**
+
 An unofficial adaptation of the Nintendo Switch English localization for the Japanese PS Vita release, **PCSG00795**, retaining Vita's controls and gameplay rules.
 
 **Current release: R22 — message, objective and location fixes (test release).** The patcher applies the complete patch in one step; no earlier patch is required.
